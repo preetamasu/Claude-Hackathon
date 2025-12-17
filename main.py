@@ -62,18 +62,7 @@ api_key = os.getenv("ANTHROPIC_API_KEY")
 
 if not api_key:
     st.error("⚠️ ANTHROPIC_API_KEY not found!")
-    st.info("""
-    **To fix this:**
-    1. Create a file called `.env` in your project folder
-    2. Add this line: `ANTHROPIC_API_KEY=your-key-here`
-    3. Save the file
-    4. Restart the app
-    
-    **Example .env file:**
-    ```
-    ANTHROPIC_API_KEY=sk-ant-api03-xxxxxxxxxxxxx
-    ```
-    """)
+   
     st.stop()
 
 # Initialize Claude client
