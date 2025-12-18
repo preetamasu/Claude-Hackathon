@@ -65,7 +65,7 @@ if not api_key:
    
     st.stop()
 
-# Initialize Claude client
+
 try:
     client = Anthropic(api_key=api_key)
 except Exception as e:
